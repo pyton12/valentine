@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>💕</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Background decorations -->
+  <div id="particles"></div>
+  <div id="bg-hearts"></div>
+
+  <!-- Music toggle -->
+  <button id="music-toggle" class="music-btn" aria-label="Toggle music">♪</button>
+
+  <!-- Main content area -->
+  <main id="stage">
+    <div id="note">
+      <div id="text-container">
+        <p id="typewriter-text"></p>
+        <span id="cursor">|</span>
+      </div>
+
+      <!-- Buttons for final step -->
+      <div id="buttons" style="display:none">
+        <button id="btn-yes" class="choice-btn yes-btn">Так</button>
+        <button id="btn-no" class="choice-btn no-btn">Ні</button>
+      </div>
+
+      <!-- Retry message -->
+      <p id="retry-msg" style="display:none">Оу, певно промазала. Спробуй ще раз 😘</p>
+
+      <!-- Tap hint -->
+      <p id="tap-hint">натисни, щоб продовжити</p>
+    </div>
+  </main>
+
+  <!-- Final screen -->
+  <div id="final-screen" style="display:none">
+    <div id="hearts-burst"></div>
+    <div id="final-note">
+      <p id="final-text">До зустрічі 14 лютого, кохана ❤️</p>
+    </div>
+  </div>
+
+  <audio id="bg-music" loop preload="auto">
+    <source src="bg-music.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
